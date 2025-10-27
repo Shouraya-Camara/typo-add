@@ -1,0 +1,51 @@
+<style> Nosifer Header : #site-header
+@import url('https://fonts.googleapis.com/css2?family=Nosifer&display=swap');
+</style>
+
+Rye pour le long texte a droite 
+#main-topic : Main (les P)
+un dossier zip 
+
+Ewert pour les span :A1 Nifleur
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Ewert&display=swap');
+</style>
+
+Rubik Burned A2: a été aperçu
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Burned&display=swap');
+</style>
+
+Macondo Swash A3: au campus du Havre
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Macondo+Swash+Caps&display=swap');
+</style>
+
+Butterfly Kids E1 : #site-footer h2 nav 
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Butterfly+Kids&display=swap');
+</style>
+
+Jacquard E2 : #site-footer nav span 
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Jacquard+24&display=swap');
+</style>
+
+
+
+Sommaire #site-footer h2 : Frijole
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Frijole&display=swap');
+</style>
+
+Creepster
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Creepster&display=swap');
+</style>
+
+
+
+header Sorcier manusien 
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
+</style>

@@ -1,0 +1,177 @@
+/*  Nosifer Header : #site-header  */
+@import url('https://fonts.googleapis.com/css2?family=Nosifer&display=swap');
+
+/* #site-footer h2 : Frijole : Sommaire */
+@import url('https://fonts.googleapis.com/css2?family=Ewert&display=swap');
+
+/* Jacquard E2 : #site-footer nav span */ 
+@import url('https://fonts.googleapis.com/css2?family=Jacquard+24&display=swap');
+
+/* #site-footer text nav  */
+@import url('https://fonts.googleapis.com/css2?family=Butterfly+Kids&display=swap');
+
+/* Ewert pour les span :A1 Nifleur */
+@import url('https://fonts.googleapis.com/css2?family=Ewert&display=swap');
+
+/* Ewert A2: a été aperçu */
+
+
+/*Sommaire site-footer h2 Frijole*/
+@import url('https://fonts.googleapis.com/css2?family=Frijole&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Butcherman&display=swap');
+
+
+/* Rubik Burned A3: au campus du Havre */
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Burned&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Macondo+Swash+Caps&display=swap');
+
+/*Henny Penny pour le haeder et pour le h2 meteo */
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Lacquer&display=swap');
+
+
+
+
+@font-face{
+    font-family: "Rye" ;
+    src: url(../Font/Rye/Rye-Regular.ttf);
+}
+
+@font-face{
+    font-family:"Mountains_of_Christmas";
+    src:url(../Font/Mountains/MountainsofChristmas-Bold.ttf) ;
+}
+
+
+header h1 span{
+    font-family: Nosifer;
+    font-size: medium;
+}
+
+
+header h1 {
+    font-family: Henny Penny;
+    font-size: 50px;
+}
+
+
+h2 {
+    
+}
+
+.ads-manu h2{
+    color: white;
+    font-family: Mountains_of_Christmas;
+}
+
+.ads-meteo h2 {
+    color: black;
+    font-size: 30px;
+    font-family: Henny Penny ;
+}
+
+.ads-zodiac h2 {
+    color: black;
+    font-size: 30px;
+    font-family: Macondo Swash Caps;
+}
+
+.text h2 span:nth-child(1) {
+    font-family: Ewert ;
+    font-size: 50px;
+}
+
+.text h2 span:nth-child(2) {
+    font-family: Macondo Swash Caps;
+}
+.text h2 span:nth-child(3) {
+    font-family: Rubik Burned ;
+    font-size: larger;
+}
+
+
+.main-topic .text h2 + p::first-letter{
+    font-family: Ewert;
+    font-size: 30px;
+    color: white;
+}
+
+.site-footer h2{
+    font-family: Frijole;
+    font-size: 40px;
+    display: flex;
+    align-items: center;    
+    justify-content: center;
+}
+
+.text p {
+    font-family: Rye;
+}
+
+.ads-meteo ul li {
+    font-family: Rye;
+}
+
+.ads-zodiac p {
+    font-family: Rye;
+}
+
+a{
+    color: black;
+
+}
+
+
+.site-footer p strong {
+    font-family: Lacquer ;
+    font-size: 32px;
+}
+
+.site-footer p  {
+    font-family: Butcherman ;
+    font-size: 32px;
+    color: black;
+}
+
+.site-footer nav{
+    font-family: Henny Penny ;
+    font-size: 25px;
+}
+
+.site-footer nav a span{
+    font-family: Henny Penny ;
+    font-size: 28px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
